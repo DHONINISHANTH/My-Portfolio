@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nishanth Saravanan - Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    /* ====== GLOBAL STYLES ====== */
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #000; /* Black background */
+      color: #ccc; /* Light grey text */
+      line-height: 1.6;
+    }
+    a { text-decoration: none; color: inherit; }
+    h1, h2 { margin: 0 0 15px; }
+
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    /* ====== HEADER ====== */
+    header {
+      text-align: center;
+      padding: 70px 20px;
+      background: #111;
+      border-bottom: 2px solid #0f0; /* Green underline */
+    }
+    header h1 {
+      font-size: 3rem;
+      color: #0f0; /* Bright green */
+    }
+    header p { font-size: 1.2rem; color: #aaa; }
+
+    /* ====== SECTION TITLES ====== */
+    h2 {
+      font-size: 1.8rem;
+      border-left: 5px solid #0f0;
+      padding-left: 10px;
+      margin-bottom: 20px;
+      color: #0f0;
+    }
+
+    /* ====== CARDS ====== */
+    .card {
+      background: #111;
+      padding: 20px;
+      border: 1px solid #0f0;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover { 
+      transform: translateY(-5px);
+      box-shadow: 0 0 15px #0f0;
+    }
+    strong { color: #0f0; }
+
+    /* ====== CONTACT LINKS ====== */
+    .contact-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .contact-links a {
+      font-size: 22px;
+      color: #0f0;
+      background: #111;
+      padding: 12px;
+      border: 1px solid #0f0;
+      border-radius: 50%;
+      transition: 0.3s;
+    }
+    .contact-links a:hover {
+      background: #0f0;
+      color: #000;
+      transform: translateY(-5px);
+    }
+
+    /* ====== FOOTER ====== */
+    footer {
+      text-align: center;
+      padding: 25px;
+      margin-top: 50px;
+      background: #111;
+      color: #666;
+      font-size: 0.9rem;
+      border-top: 2px solid #0f0;
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <h1>Nishanth Saravanan</h1>
+    <p>Final Year CSE Student | Java & Data Science Enthusiast</p>
+  </header>
+
+  <!-- ABOUT -->
+  <section class="about">
+    <h2>👨‍💻 About Me</h2>
+    <p>
+      Hi, I’m <strong>Nishanth</strong>, a Computer Science and Engineering student passionate about 
+      <strong>Java, Data Science, and Problem-Solving</strong>.  
+      I enjoy building impactful projects, exploring coding platforms, and constantly learning new technologies to grow as a software engineer.
+    </p>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="education">
+    <h2>🎓 Education</h2>
+    <div class="card">
+      <p><strong>B.E. Computer Science and Engineering</strong></p>
+      <p>Muthayammal Engineering College | Final Year | 2025</p>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="experience">
+    <h2>💼 Experience</h2>
+    <div class="card">
+      <p><strong>Internship / Training</strong> (Placeholder)</p>
+      <p>Details of your experience can go here. If not available, you can add later.</p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills">
+    <h2>🛠️ Skills</h2>
+    <div class="card">
+      <ul>
+        <li><strong>Languages:</strong> Java, Python, C, HTML, CSS, JavaScript</li>
+        <li><strong>Tools & Tech:</strong> Git, VS Code, MySQL</li>
+        <li><strong>Domains:</strong> Data Science, Web Development, Problem-Solving</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects">
+    <h2>🚀 Projects</h2>
+    <div class="card">
+      <p><strong>Smart Traffic Signalling System</strong> – IoT + AI based system for efficient traffic management.</p>
+    </div>
+    <div class="card">
+      <p><strong>House Price Prediction Model</strong> – Data Science project using ML algorithms for predicting housing prices.</p>
+    </div>
+    <div class="card">
+      <p><strong>Portfolio Website</strong> – A personal portfolio to showcase projects and skills.</p>
+    </div>
+  </section>
+
+  <!-- FEEDBACK -->
+  <section class="feedback">
+    <h2>💬 Feedback</h2>
+    <div class="card">
+      <p>“Nishanth is a dedicated learner with strong problem-solving skills.” – <em>Professor</em></p>
+    </div>
+    <div class="card">
+      <p>“Shows great consistency in competitive programming and coding challenges.” – <em>Peer</em></p>
+    </div>
+    <div class="card">
+      <p>“Always curious and quick to pick up new technologies.” – <em>Mentor</em></p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact">
+    <h2>📬 Contact</h2>
+    <p>Feel free to reach out to me via email or connect on platforms below.</p>
+    <div class="contact-links">
+      <a href="mailto:nishanthsaravanan07@gmail.com"><i class="fas fa-envelope"></i></a>
+      <a href="https://github.com/DHONINISHANTH" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/nishanth-saravanan-320968261" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="https://leetcode.com/u/nishanth_saravanan/" target="_blank"><i class="fas fa-code"></i></a>
+      <a href="https://www.codechef.com/users/byte_chef_07" target="_blank"><i class="fas fa-utensils"></i></a>
+      <a href="https://www.hackerrank.com/profile/nishanthsaravan2" target="_blank"><i class="fab fa-hackerrank"></i></a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    &copy; 2025 Nishanth Saravanan. Built with 💚 and code.
+  </footer>
+</body>
+</html>
